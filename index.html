@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBank - Banking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🏦 SmartBank</h2>
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#accounts">My Accounts</a>
+        <a href="#transactions">Transactions</a>
+        <a href="#create">Create Account</a>
+    </nav>
+    <p class="side-footer">Smart Banking System</p>
+</div>
+
+<main>
+    <header>
+        <div>
+            <h1>Banking Dashboard</h1>
+            <p>Welcome to SmartBank!</p>
+        </div>
+        <div class="profile">👤 User</div>
+    </header>
+
+    <section id="dashboard">
+        <h2>Overview</h2>
+        <div class="summary">
+            <div class="card">
+                <p>Total Balance</p>
+                <h2 id="totalBalance">₹0.00</h2>
+            </div>
+            <div class="card">
+                <p>Total Accounts</p>
+                <h2 id="totalAccounts">0</h2>
+            </div>
+            <div class="card">
+                <p>Total Transactions</p>
+                <h2 id="totalTransactions">0</h2>
+            </div>
+        </div>
+    </section>
+
+    <section id="accounts">
+        <h2>My Accounts</h2>
+        <div id="accountList" class="account-grid"></div>
+    </section>
+
+    <section id="create">
+        <h2>Create New Account</h2>
+        <div class="panel">
+            <form id="accountForm">
+                <label>Account Holder Name</label>
+                <input type="text" id="holderName" required
+                       placeholder="Enter your name">
+
+                <label>Account Type</label>
+                <select id="accountType" required>
+                    <option value="Savings">Savings Account</option>
+                    <option value="Current">Current Account</option>
+                    <option value="Salary">Salary Account</option>
+                    <option value="Fixed Deposit">Fixed Deposit</option>
+                </select>
+
+                <label>Initial Deposit (₹)</label>
+                <input type="number" id="initialDeposit"
+                       min="0" step="0.01" value="0" required>
+
+                <button type="submit">Create Account</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="operations">
+        <h2>Banking Operations</h2>
+        <div class="panel">
+            <form id="transactionForm">
+                <label>Select Account</label>
+                <select id="selectedAccount" required></select>
+
+                <label>Operation</label>
+                <select id="operation">
+                    <option value="Deposit">Deposit</option>
+                    <option value="Withdraw">Withdraw</option>
+                </select>
+
+                <label>Amount (₹)</label>
+                <input type="number" id="amount"
+                       min="0.01" step="0.01" required
+                       placeholder="Enter amount">
+
+                <button type="submit">Submit Transaction</button>
+            </form>
+        </div>
+
+        <h3>Transfer Money</h3>
+        <div class="panel">
+            <form id="transferForm">
+                <label>From Account</label>
+                <select id="fromAccount" required></select>
+
+                <label>To Account</label>
+                <select id="toAccount" required></select>
+
+                <label>Transfer Amount (₹)</label>
+                <input type="number" id="transferAmount"
+                       min="0.01" step="0.01" required>
+
+                <button type="submit">Transfer Money</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="transactions">
+        <h2>Recent Transactions</h2>
+        <div class="panel">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Account</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="transactionList">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<div id="message" class="message"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
