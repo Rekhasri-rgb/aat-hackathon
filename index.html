@@ -1,298 +1,328 @@
-
+Pranathi IARE:
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SmartBank | AAT Hackathon</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartBank - Banking System</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #211b49;
+    line-height: 1.6;
+}
+
+header {
+    background: #ffffff;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #e5dcff;
+}
+
+header h2 {
+    color: #6035d5;
+}
+
+nav a {
+    text-decoration: none;
+    color: #211b49;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #6035d5;
+}
+
+.hero {
+    background: linear-gradient(120deg, #f3efff, #ffffff);
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #211b49;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #6035d5;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #655f80;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #6035d5;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #4522a8;
+}
+
+section {
+    padding: 60px 9%;
+    text-align: center;
+}
+
+section h2 {
+    color: #6035d5;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+section p {
+    color: #655f80;
+    max-width: 850px;
+    margin: auto;
+}
+
+.dark {
+    background: #f3efff;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #e5dcff;
+    box-shadow: 0 5px 18px #6035d51a;
+}
+
+.card h3 {
+    color: #6035d5;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+.icon {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.presentation iframe {
+    width: 100%;
+    height: 600px;
+    border: 2px solid #6035d5;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+footer {
+    background: #211b49;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    color: white;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+
+    .presentation iframe {
+        height: 400px;
+    }
+}
+</style>
 </head>
+
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar">
-    <div class="logo">
-        <i class="fa-solid fa-building-columns"></i>
-        Smart<span>Bank</span>
-    </div>
+<header>
+    <h2>🏦 SMART BANK</h2>
 
-    <div class="nav-links">
+    <nav>
         <a href="#home">Home</a>
-        <a href="#dashboard">Dashboard</a>
-        <a href="#accounts">Accounts</a>
-        <a href="#operations">Services</a>
-        <a href="#transactions">Transactions</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#accounts">Account Types</a>
+        <a href="#presentation">PPT</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Banking System with Multiple <span>Account Types</span></h1>
+
+    <p>A modern, secure and user-friendly banking management system.</p>
+
+    <a href="#features" class="button">Explore Project</a>
+    <a href="#presentation" class="button">View Presentation</a>
+
+    <div style="font-size:75px; margin-top:25px;">
+        🏛 💳 🔒 💰
     </div>
+</div>
 
-    <a href="#create" class="nav-button">Open Account <i class="fa-solid fa-arrow-right"></i></a>
-</nav>
+<section id="about">
+    <h2>About Our Project</h2>
 
-<!-- HERO SECTION -->
-<section class="hero" id="home">
-    <div class="hero-content">
-        <span class="tag">✦ NEXT GENERATION BANKING</span>
+    <p>
+        The Banking System with Multiple Account Types
+        is designed to manage different customer accounts
+        and perform basic banking operations.
+        It demonstrates account management, deposits,
+        withdrawals and balance enquiry.
+    </p>
+</section>
 
-        <h1>Banking Made<br>
-            <span>Simple & Smart.</span>
-        </h1>
+<section class="dark" id="features">
+    <h2>Key Features</h2>
 
-        <p>
-            Experience smarter banking with multiple account types,
-            easy transactions and complete control over your money.
-        </p>
+    <div class="cards">
 
-        <div class="hero-buttons">
-            <a href="#dashboard" class="primary-btn">Explore Dashboard</a>
-            <a href="#create" class="secondary-btn">Create Account</a>
+        <div class="card">
+            <div class="icon">🔐</div>
+            <h3>Secure Access</h3>
+            <p>Organized access to customer and account information.</p>
         </div>
 
-        <div class="trust">
-            <i class="fa-solid fa-shield-halved"></i>
-            Smart Banking Experience
-            <span>•</span>
-            Multiple Account Management
-        </div>
-    </div>
-
-    <div class="hero-visual">
-        <div class="hero-circle"></div>
-        <div class="bank-icon">
-            <i class="fa-solid fa-building-columns"></i>
+        <div class="card">
+            <div class="icon">💸</div>
+            <h3>Transactions</h3>
+            <p>Perform deposits and withdrawals.</p>
         </div>
 
-        <div class="floating-card">
-            <div class="float-top">
-                <span>MY BANK ACCOUNT</span>
-                <i class="fa-brands fa-cc-visa"></i>
-            </div>
-            <h2>Smart Banking</h2>
-            <p>•••• •••• •••• 2026</p>
-            <div class="float-bottom">
-                <span>SMARTBANK USER</span>
-                <i class="fa-solid fa-wifi"></i>
-            </div>
+        <div class="card">
+            <div class="icon">📊</div>
+            <h3>Balance Enquiry</h3>
+            <p>Check and manage account balance details.</p>
         </div>
 
-        <div class="float-note">
-            <i class="fa-solid fa-circle-check"></i>
-            Easy Transactions
+Pranathi IARE:
+<div class="card">
+            <div class="icon">👤</div>
+            <h3>Account Management</h3>
+            <p>Maintain customer and account records.</p>
         </div>
+
     </div>
 </section>
 
-<!-- DASHBOARD -->
-<main class="container">
+<section id="accounts">
+    <h2>Multiple Account Types</h2>
 
-<section id="dashboard" class="section">
-    <div class="section-heading">
-        <div>
-            <span class="small-title">YOUR FINANCIAL OVERVIEW</span>
-            <h2>Welcome to SmartBank 👋</h2>
-            <p>Manage your money, accounts and transactions in one place.</p>
-        </div>
-        <span class="live-status"><i class="fa-solid fa-circle"></i> Dashboard Active</span>
-    </div>
+    <div class="cards">
 
-    <div class="summary">
-        <div class="stat-card balance-card">
-            <div class="stat-icon"><i class="fa-solid fa-wallet"></i></div>
-            <p>Total Balance</p>
-            <h2 id="totalBalance">₹0.00</h2>
-            <span>Your combined account balance</span>
-        </div>
-
-        <div class="stat-card">
-            <div class="stat-icon purple"><i class="fa-solid fa-credit-card"></i></div>
-            <p>Total Accounts</p>
-            <h2 id="totalAccounts">0</h2>
-            <span>All your bank accounts</span>
-        </div>
-
-        <div class="stat-card">
-            <div class="stat-icon orange"><i class="fa-solid fa-arrow-right-arrow-left"></i></div>
-            <p>Total Transactions</p>
-            <h2 id="totalTransactions">0</h2>
-            <span>Your transaction activities</span>
-        </div>
-    </div>
-</section>
-
-<!-- ACCOUNT TYPES -->
-<section id="accounts" class="section">
-    <div class="section-heading">
-        <div>
-            <span class="small-title">BANKING SOLUTIONS</span>
-            <h2>Explore Account Types</h2>
-            <p>Choose the account that suits your financial needs.</p>
-        </div>
-        <a href="#create" class="text-link">Open New Account →</a>
-    </div>
-
-    <div class="type-grid">
-        <div class="type-card">
-            <div class="type-icon blue"><i class="fa-solid fa-piggy-bank"></i></div>
+        <div class="card">
+            <div class="icon">🐖</div>
             <h3>Savings Account</h3>
-            <p>Save your money and manage your daily financial needs.</p>
-            <a href="#create">Get Started →</a>
+            <p>For personal savings and regular banking needs.</p>
         </div>
 
-        <div class="type-card">
-            <div class="type-icon purple"><i class="fa-solid fa-building"></i></div>
+        <div class="card">
+            <div class="icon">🏢</div>
             <h3>Current Account</h3>
-            <p>Designed for businesses and frequent transactions.</p>
-            <a href="#create">Get Started →</a>
+            <p>For frequent financial transactions.</p>
         </div>
 
-        <div class="type-card">
-            <div class="type-icon orange"><i class="fa-solid fa-money-check-dollar"></i></div>
-            <h3>Salary Account</h3>
-            <p>Manage your monthly salary and personal finances.</p>
-            <a href="#create">Get Started →</a>
-        </div>
-
-        <div class="type-card">
-            <div class="type-icon green"><i class="fa-solid fa-chart-line"></i></div>
+        <div class="card">
+            <div class="icon">📅</div>
             <h3>Fixed Deposit</h3>
-            <p>Grow your savings with a fixed deposit plan.</p>
-            <a href="#create">Get Started →</a>
+            <p>For deposits maintained over a selected period.</p>
         </div>
-    </div>
 
-    <div id="accountList" class="account-grid"></div>
-</section>
-
-<!-- CREATE ACCOUNT -->
-<section id="create" class="section form-section">
-    <div class="section-heading">
-        <div>
-            <span class="small-title">JOIN SMARTBANK</span>
-            <h2>Open Your New Account</h2>
-            <p>Enter your details to create a new bank account.</p>
+        <div class="card">
+            <div class="icon">🪙</div>
+            <h3>Recurring Deposit</h3>
+            <p>For saving a fixed amount regularly.</p>
         </div>
-        <i class="fa-solid fa-user-plus section-big-icon"></i>
-    </div>
 
-    <div class="form-card">
-        <form id="accountForm">
-            <label>Account Holder Name</label>
-            <input type="text" id="holderName" placeholder="Enter your full name" required>
-
-            <label>Select Account Type</label>
-            <select id="accountType" required>
-                <option value="Savings">Savings Account</option>
-                <option value="Current">Current Account</option>
-                <option value="Salary">Salary Account</option>
-                <option value="Fixed Deposit">Fixed Deposit</option>
-            </select>
-
-            <label>Initial Deposit (₹)</label>
-            <input type="number" id="initialDeposit" min="0" step="0.01" placeholder="Enter amount" required>
-
-            <button type="submit" class="submit-btn">
-                Create My Account <i class="fa-solid fa-arrow-right"></i>
-            </button>
-        </form>
     </div>
 </section>
 
-<!-- BANKING OPERATIONS -->
-<section id="operations" class="section">
-    <div class="section-heading">
-        <div>
-            <span class="small-title">QUICK BANKING</span>
-            <h2>Banking Services</h2>
-            <p>Perform your banking operations easily.</p>
-        </div>
-    </div>
+<section class="dark">
+    <h2>System Operations</h2>
 
-    <div class="operations-grid">
-        <div class="operation-card">
-            <div class="operation-icon green"><i class="fa-solid fa-circle-plus"></i></div>
-            <h3>Deposit Money</h3>
-            <p>Add money to your selected account.</p>
+    <div class="cards">
 
-            <form id="transactionForm">
-                <label>Select Account</label>
-                <select id="selectedAccount" required></select>
-
-                <label>Operation</label>
-                <select id="operation">
-                    <option value="Deposit">Deposit</option>
-                    <option value="Withdraw">Withdraw</option>
-                </select>
-
-                <label>Amount (₹)</label>
-                <input type="number" id="amount" min="0.01" step="0.01" placeholder="Enter amount" required>
-
-                <button type="submit" class="submit-btn">Submit Transaction</button>
-            </form>
+        <div class="card">
+            <h3>Create Account</h3>
+            <p>Register new customer accounts.</p>
         </div>
 
-        <div class="operation-card">
-            <div class="operation-icon purple"><i class="fa-solid fa-paper-plane"></i></div>
-            <h3>Transfer Money</h3>
-            <p>Transfer money between your accounts.</p>
-
-            <form id="transferForm">
-                <label>From Account</label>
-                <select id="fromAccount" required></select>
-
-                <label>To Account</label>
-                <select id="toAccount" required></select>
-
-                <label>Transfer Amount (₹)</label>
-                <input type="number" id="transferAmount" min="0.01" step="0.01" placeholder="Enter amount" required>
-
-                <button type="submit" class="submit-btn">Transfer Money</button>
-            </form>
+        <div class="card">
+            <h3>Deposit</h3>
+            <p>Add money to an account.</p>
         </div>
+
+        <div class="card">
+            <h3>Withdraw</h3>
+            <p>Withdraw an eligible amount.</p>
+        </div>
+
+        <div class="card">
+            <h3>View Details</h3>
+            <p>Display account and balance information.</p>
+        </div>
+
     </div>
 </section>
 
-<!-- TRANSACTIONS -->
-<section id="transactions" class="section">
-    <div class="section-heading">
-        <div>
-            <span class="small-title">ACCOUNT ACTIVITY</span>
-            <h2>Recent Transactions</h2>
-            <p>Track your deposits, withdrawals and transfers.</p>
-        </div>
-        <i class="fa-solid fa-clock-rotate-left section-big-icon"></i>
-    </div>
+<section class="presentation" id="presentation">
+    <h2>Our Project Presentation</h2>
 
-    <div class="table-card">
-        <div class="table-scroll">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Date</th>
-                        <th>Account Number</th>
-                        <th>Transaction Type</th>
-                        <th>Amount</th>
-                        <th>Status</th>
-                    </tr>
-                </thead>
-                <tbody id="transactionList">
-                    <tr><td colspan="5">No transactions available</td></tr>
-                </tbody>
-            </table>
-        </div>
-    </div>
+    <p>Explore our complete Banking System presentation.</p>
+
+    <iframe
+        src="banking-presentation.pdf"
+        title="Banking System Presentation">
+    </iframe>
+
+    <br><br>
+
+    <a class="button"
+       href="banking-presentation.pdf"
+       target="_blank">
+       View Full Presentation
+    </a>
 </section>
 
-</main>
-
-<!-- FOOTER -->
 <footer>
-    <div class="footer-logo"><i class="fa-solid fa-building-columns"></i> SmartBank</div>
-    <p>Smart Banking System | AAT Hackathon Project</p>
-    <p class="copyright">© 2026 SmartBank. Educational Demo Project.</p>
+    <p> AAT Hackathon | Banking System with Multiple Account Types</p>
+    <p>Secure • Simple • Smart Banking</p>
 </footer>
 
-<div id="message" class="message"></div>
-
-<script src="script.js"></script>
 </body>
 </html>
